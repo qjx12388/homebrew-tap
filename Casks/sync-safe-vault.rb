@@ -15,7 +15,7 @@ cask "sync-safe-vault" do
   desc "Local-only sync health monitor, rolling FastCDC snapshots, and bulk Trash restorer"
   homepage "https://qjx12388.github.io/sync-safe-vault/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SyncSafeVault.app"
   binary "#{appdir}/SyncSafeVault.app/Contents/MacOS/ssv"

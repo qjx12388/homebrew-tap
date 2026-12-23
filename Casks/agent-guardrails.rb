@@ -15,7 +15,7 @@ cask "agent-guardrails" do
   desc "Desktop control center and spend firewall for AI coding agents"
   homepage "https://qjx12388.github.io/agent-guardrails/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "AgentGuardrails.app"
   binary "#{appdir}/AgentGuardrails.app/Contents/MacOS/aguard"

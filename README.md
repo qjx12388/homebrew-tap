@@ -5,6 +5,9 @@ Official Homebrew tap for [`agent-guardrails`](https://github.com/qjx12388/agent
 ## Install
 
 ```bash
+# On newer Homebrew versions, trust the tap once:
+brew tap qjx12388/tap && brew trust qjx12388/tap
+
 # agent-guardrails CLI (macOS & Linux)
 brew install qjx12388/tap/aguard
 
